@@ -1,0 +1,73 @@
+{
+  "timestamp": "2025-10-23T19:47:59.253061",
+  "total_tests": 13,
+  "passed_tests": 13,
+  "success_rate": 100.0,
+  "results": [
+    {
+      "test": "API Root",
+      "status": "PASSED",
+      "details": "Status: 200"
+    },
+    {
+      "test": "Create Cattle",
+      "status": "PASSED",
+      "details": "Status: 200"
+    },
+    {
+      "test": "Get All Cattle",
+      "status": "PASSED",
+      "details": "Status: 200"
+    },
+    {
+      "test": "Get Cattle by ID",
+      "status": "PASSED",
+      "details": "Status: 200"
+    },
+    {
+      "test": "Update Cattle",
+      "status": "PASSED",
+      "details": "Status: 200"
+    },
+    {
+      "test": "Disease Prediction",
+      "status": "PASSED",
+      "details": "Status: 200"
+    },
+    {
+      "test": "Create Health Record",
+      "status": "PASSED",
+      "details": "Status: 200"
+    },
+    {
+      "test": "Get Cattle Health Records",
+      "status": "PASSED",
+      "details": "Status: 200"
+    },
+    {
+      "test": "Get All Health Records",
+      "status": "PASSED",
+      "details": "Status: 200"
+    },
+    {
+      "test": "Get Diseases",
+      "status": "PASSED",
+      "details": "Status: 200"
+    },
+    {
+      "test": "Get Diseases",
+      "status": "PASSED",
+      "details": "Status: 200"
+    },
+    {
+      "test": "Get Disease by ID",
+      "status": "PASSED",
+      "details": "Status: 200"
+    },
+    {
+      "test": "Delete Cattle",
+      "status": "PASSED",
+      "details": "Status: 200"
+    }
+  ]
+}
